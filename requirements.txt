@@ -1,0 +1,5 @@
+streamlit
+google-genai
+openpyxl
+opencv-python-headless
+numpy
